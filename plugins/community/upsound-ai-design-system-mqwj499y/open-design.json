@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "upsound-ai-design-system-mqwj499y",
+  "title": "UpSound AI — Design System",
+  "version": "0.1.0",
+  "description": "Источник правды для дизайн-системы UpSound AI, извлечённой из репозитория `upsound-ai/upsound-ai-frontend/upsound-ai-design-system/project` (`colors_and_type.css`, `liquid_glass.css`, `background.css`, `*.tsx`, `SKILL.md",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

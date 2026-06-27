@@ -1,0 +1,19 @@
+{
+  "candidateId": "f4379d30-a59f-43b1-9059-5bc1035ecfb7",
+  "projectId": "2d952f69-0401-4e16-8d4e-4404eee3707b",
+  "runId": "905ba456-da7c-4d09-863f-08ca68cb4921",
+  "conversationId": "4a953c31-e968-438e-b2c5-f826c6431ca6",
+  "provenance": {
+    "summary": "Detected from DESIGN.md after a successful run.",
+    "detectedAt": 1782574811467
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "DESIGN.md",
+      "label": "DESIGN.md",
+      "size": 7491,
+      "copied": true
+    }
+  ]
+}
